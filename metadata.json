@@ -1,0 +1,6 @@
+{
+  "name": "Alliance War Tile Map",
+  "description": "A strategic tile map visualization of four alliances vying for control of a central tower, inspired by RTS games. It displays the territories of the FFS, DK, SUN, and VEX alliances.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
